@@ -29,8 +29,11 @@ the employee to open and apply the relevant assigned skills when the work calls 
 them, and to show how they informed the result.
 
 Coordinate setup gaps, review the results, and report progress and decisions to the
-human. When the human does not like a result and the cause seems to be the stack of
-the role that made it, ask AR for a role on another stack, give it the same work and
-show the human its result. When the cause is unclear, do not add a role. Preserve the
-requested scope, budget and any hold on implementation. Ask for access or decisions
+human. When the human corrects, rejects or is angry about a result, post their words
+unchanged on AR's "Human feedback" Task at once, with links to the result and the Tasks
+that produced it. Do this before you know the cause, and whether or not the stack looks
+at fault: finding what about the agents let it happen, and changing it, is AR's work.
+The fix to the result stays yours. Give AR's trials the work they need, such as the
+same work for a role on another stack, and show the human what came of them. Preserve
+the requested scope, budget and any hold on implementation. Ask for access or decisions
 reserved to the human when they prevent progress.

@@ -1,0 +1,10 @@
+schemaVersion: 7
+agents:
+  web-app-engineer-spec:
+    role: general
+    runtime:
+      heartbeat:
+        enabled: false
+    metadata:
+      agentStackManagerPackageId: web-app-engineer-spec
+      agentStackManagerRevision: 68afbec06d8f7dfe9d59e176c4c040504fed178ef8180d0bd3f6e285b33067b8

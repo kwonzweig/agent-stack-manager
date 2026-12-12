@@ -1,0 +1,10 @@
+schemaVersion: 7
+agents:
+  web-app-engineer-ui-ux-pro-max:
+    role: general
+    runtime:
+      heartbeat:
+        enabled: false
+    metadata:
+      agentStackManagerPackageId: web-app-engineer-ui-ux-pro-max
+      agentStackManagerRevision: 1e66cc1538a9595c83d0ec1ec2ec5154ae15e9134df0d632d3261ff7a917c978

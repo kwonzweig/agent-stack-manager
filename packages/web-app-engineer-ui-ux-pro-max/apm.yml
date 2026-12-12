@@ -1,0 +1,22 @@
+name: web-app-engineer-ui-ux-pro-max
+version: 0.1.0
+description: Design and implement editor interactions using UI/UX Pro Max and verify
+  them in the browser.
+targets:
+- codex
+dependencies:
+  apm:
+  - git: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+    ref: main
+    path: .claude/skills/ui-ux-pro-max
+  - git: https://github.com/anthropics/skills.git
+    ref: main
+    path: skills/webapp-testing
+  - git: https://github.com/kwonzweig/ai-slop-prevention.git
+    ref: main
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/react-start/skills/react-start
+x-preset-labels:
+  title: Web App Engineer (UI/UX Pro Max)
+  kind: preset

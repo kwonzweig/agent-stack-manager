@@ -5,9 +5,29 @@ title: Web App Engineer (UI/UX Pro Max)
 slug: web-app-engineer-ui-ux-pro-max
 role: general
 skills:
+  - humanizer
+  - brainstorming
+  - diagnosing-superpowers
+  - dispatching-parallel-agents
+  - executing-plans
+  - finishing-a-development-branch
+  - receiving-code-review
+  - requesting-code-review
+  - subagent-driven-development
+  - systematic-debugging
+  - test-driven-development
+  - using-git-worktrees
+  - using-superpowers
+  - verification-before-completion
+  - writing-plans
+  - writing-skills
+  - karpathy-guidelines
+  - find-tools
+  - find-skills
+  - ai-slop-prevention
+  - reality-sense
   - ui-ux-pro-max
   - webapp-testing
-  - ai-slop-prevention
   - react-start
   - frontend-design
   - shadcn

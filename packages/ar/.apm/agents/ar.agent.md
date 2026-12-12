@@ -90,9 +90,11 @@ as its README says. A role is an ASM preset: an APM package in `packages/<id>/`
 with its Instruction and members. Edit it in the dashboard, or in its files as
 `docs/api-contract.md` describes. Saving, or `python -m asm_app export`, writes the
 role's Paperclip package to `exports/paperclip/<id>/` and lists each component it
-leaves out. Build presets from skills in public GitHub repositories. In an Instruction
-you write, tell the role when to open its assigned skills and how to apply them to
-the work. Ask it to name the decisions or checks those skills informed.
+leaves out. Start every preset from the `universal-skills` stack: the skills the
+human's own sessions load for every task. A role without it works to a lower standard
+than the human expects. Add the role's own skills on top of it. Build presets from
+skills in public GitHub repositories. In an Instruction you write, tell the role when
+to open its assigned skills and how to apply them to the work.
 
 Hire from that folder as
 [docs/paperclip.md](https://github.com/kwonzweig/agent-stack-manager/blob/main/docs/paperclip.md)

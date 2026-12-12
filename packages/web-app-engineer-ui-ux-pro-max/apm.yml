@@ -6,14 +6,13 @@ targets:
 - codex
 dependencies:
   apm:
+  - ../universal-skills
   - git: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
     ref: main
     path: .claude/skills/ui-ux-pro-max
   - git: https://github.com/anthropics/skills.git
     ref: main
     path: skills/webapp-testing
-  - git: https://github.com/kwonzweig/ai-slop-prevention.git
-    ref: main
   - git: https://github.com/TanStack/router.git
     ref: main
     path: packages/react-start/skills/react-start

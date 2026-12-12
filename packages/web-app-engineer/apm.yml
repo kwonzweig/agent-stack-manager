@@ -6,51 +6,7 @@ targets:
 - codex
 dependencies:
   apm:
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/brainstorming
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/diagnosing-superpowers
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/dispatching-parallel-agents
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/executing-plans
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/finishing-a-development-branch
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/receiving-code-review
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/requesting-code-review
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/subagent-driven-development
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/systematic-debugging
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/test-driven-development
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/using-git-worktrees
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/using-superpowers
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/verification-before-completion
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/writing-plans
-  - git: https://github.com/obra/superpowers.git
-    ref: main
-    path: skills/writing-skills
+  - ../universal-skills
   - git: https://github.com/garrytan/gstack.git
     ref: main
     path: qa
@@ -96,8 +52,6 @@ dependencies:
   - git: https://github.com/anthropics/skills.git
     ref: main
     path: skills/webapp-testing
-  - git: https://github.com/kwonzweig/ai-slop-prevention.git
-    ref: main
   - name: frontend-design
     marketplace: claude-plugins-official
   mcp:

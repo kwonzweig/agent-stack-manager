@@ -7,17 +7,10 @@ targets:
 - codex
 dependencies:
   apm:
+  - ../universal-skills
   - git: https://github.com/kwonzweig/agent-operating-standards.git
     ref: main
     path: skills/agent-operating-standards
-  - git: https://github.com/kwonzweig/there-is-a-tool-for-that.git
-    ref: main
-    path: skills/find-tools
-  - git: https://github.com/vercel-labs/skills.git
-    ref: main
-    path: skills/find-skills
-  - git: https://github.com/blader/humanizer.git
-    ref: main
   - name: session-report
     marketplace: claude-plugins-official
   mcp: []

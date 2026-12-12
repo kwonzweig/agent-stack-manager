@@ -1,0 +1,73 @@
+name: universal-skills
+version: 0.1.0
+description: 'The skills every role carries: the ones the Universal Skill Catalog
+  (kwonzweig/universal-skill-catalog) loads into every session.'
+dependencies:
+  apm:
+  - git: https://github.com/blader/humanizer.git
+    ref: main
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/brainstorming
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/diagnosing-superpowers
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/dispatching-parallel-agents
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/executing-plans
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/finishing-a-development-branch
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/receiving-code-review
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/requesting-code-review
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/subagent-driven-development
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/systematic-debugging
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/test-driven-development
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/using-git-worktrees
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/using-superpowers
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/verification-before-completion
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/writing-plans
+  - git: https://github.com/obra/superpowers.git
+    ref: main
+    path: skills/writing-skills
+  - git: https://github.com/multica-ai/andrej-karpathy-skills.git
+    ref: main
+    path: skills/karpathy-guidelines
+  - git: https://github.com/kwonzweig/there-is-a-tool-for-that.git
+    ref: main
+    path: skills/find-tools
+  - git: https://github.com/vercel-labs/skills.git
+    ref: main
+    path: skills/find-skills
+  - git: https://github.com/kwonzweig/ai-slop-prevention.git
+    ref: main
+  - git: https://github.com/kwonzweig/reality-sense.git
+    ref: main
+    path: skills/reality-sense
+  mcp: []
+x-preset-labels:
+  title: Universal skills
+  kind: stack
+  workArea: []
+  usage: []

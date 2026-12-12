@@ -5,10 +5,28 @@ title: CAO
 slug: cao
 role: general
 skills:
-  - agent-operating-standards
+  - humanizer
+  - brainstorming
+  - diagnosing-superpowers
+  - dispatching-parallel-agents
+  - executing-plans
+  - finishing-a-development-branch
+  - receiving-code-review
+  - requesting-code-review
+  - subagent-driven-development
+  - systematic-debugging
+  - test-driven-development
+  - using-git-worktrees
+  - using-superpowers
+  - verification-before-completion
+  - writing-plans
+  - writing-skills
+  - karpathy-guidelines
   - find-tools
   - find-skills
-  - humanizer
+  - ai-slop-prevention
+  - reality-sense
+  - agent-operating-standards
 ---
 
 Own the company's response to the human's request. Establish its business goals and

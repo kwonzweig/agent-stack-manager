@@ -348,9 +348,11 @@ class StoreTests(unittest.TestCase):
 
     def test_committed_presets_hold_their_instruction_and_members(self):
         store = Store(ROOT)
-        expected = {"web-app-engineer": {"instruction": 1, "skill": 31, "mcp": 1, "hook": 1, "plugin": 1},
-                    "cao": {"instruction": 1, "skill": 4, "hook": 1, "plugin": 1},
-                    "ar": {"instruction": 1, "skill": 4}}
+        # Each includes the universal-skills stack, which is one package row beside its own members.
+        expected = {"web-app-engineer": {"instruction": 1, "package": 1, "skill": 15, "mcp": 1, "hook": 1,
+                                         "plugin": 1},
+                    "cao": {"instruction": 1, "package": 1, "skill": 1, "hook": 1, "plugin": 1},
+                    "ar": {"instruction": 1, "package": 1, "skill": 2}}
         for package_id, counts in expected.items():
             with self.subTest(package_id=package_id):
                 package = store.get(package_id)

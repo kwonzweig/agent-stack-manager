@@ -8,12 +8,7 @@ targets:
 - codex
 dependencies:
   apm:
-  - git: https://github.com/kwonzweig/there-is-a-tool-for-that.git
-    ref: main
-    path: skills/find-tools
-  - git: https://github.com/vercel-labs/skills.git
-    ref: main
-    path: skills/find-skills
+  - ../universal-skills
   - git: https://github.com/kwonzweig/agent-operating-standards.git
     ref: main
     path: skills/agent-operating-standards

@@ -71,6 +71,7 @@ To review a captured private inventory alongside the shared presets, use a separ
 
 ## Presets in this repo
 
+- **Universal skills** ([package](packages/universal-skills)) is a stack that CAO, AI Resources and the web app roles include: the skills the [Universal Skill Catalog](https://github.com/kwonzweig/universal-skill-catalog) loads into every session.
 - **CAO** ([package](packages/cao), [export](exports/paperclip/cao)) receives requests and delegates them.
 - **AI Resources** ([package](packages/ar), [export](exports/paperclip/ar)) acts first on the human's feedback about results, and researches, builds and hires roles as presets in ASM.
 - **Web app engineer** ([package](packages/web-app-engineer), [export](exports/paperclip/web-app-engineer)) builds and reviews web apps.

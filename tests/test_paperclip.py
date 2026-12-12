@@ -271,6 +271,17 @@ class RevisionTests(unittest.TestCase):
         self.assertNotEqual(_export_digest(bundle), _export_digest({"web": bundle["ar"], "ar": bundle["web"]}))
 
 
+# The skills of the universal-skills stack, in its order. A role that includes the stack exports them first.
+UNIVERSAL = ["humanizer", "brainstorming", "diagnosing-superpowers", "dispatching-parallel-agents",
+             "executing-plans", "finishing-a-development-branch", "receiving-code-review",
+             "requesting-code-review", "subagent-driven-development", "systematic-debugging",
+             "test-driven-development", "using-git-worktrees", "using-superpowers",
+             "verification-before-completion", "writing-plans", "writing-skills", "karpathy-guidelines",
+             "find-tools", "find-skills", "ai-slop-prevention", "reality-sense"]
+ROLES = ("cao", "ar", "web-app-engineer", "web-app-engineer-spec", "web-app-engineer-ui-ux-pro-max",
+         "web-app-reviewer")
+
+
 class RepositoryTests(unittest.TestCase):
     """Exports of packages read from disk."""
 
@@ -291,10 +302,16 @@ class RepositoryTests(unittest.TestCase):
     def convert(self, identifier):
         return paperclip.convert(Store(self.root).get(identifier), root=self.root)
 
-    def test_cao_exports_its_four_skills_with_a_root_path_for_humanizer(self):
+    def test_every_role_exports_the_universal_skills_first(self):
+        for identifier in ROLES:
+            with self.subTest(identifier):
+                report = paperclip.convert(Store(ROOT).get(identifier), root=ROOT)
+                self.assertEqual(agent(report, identifier)[0]["skills"][:len(UNIVERSAL)], UNIVERSAL)
+
+    def test_cao_exports_the_universal_skills_and_its_own_with_a_root_path_for_humanizer(self):
         report = paperclip.convert(Store(ROOT).get("cao"), root=ROOT)
         front, _, extension = agent(report, "cao")
-        self.assertEqual(front["skills"], ["agent-operating-standards", "find-tools", "find-skills", "humanizer"])
+        self.assertEqual(front["skills"], [*UNIVERSAL, "agent-operating-standards"])
         self.assertEqual((front["role"], extension["role"]), ("general", "general"))
         source = frontmatter(written(report)["skills/humanizer/SKILL.md"])[0]["metadata"]["sources"][0]
         self.assertEqual((source["path"], source["url"]), (".", "https://github.com/blader/humanizer/tree/main"))
@@ -305,8 +322,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertEqual([row["id"] for row in report["items"] if paperclip.needs_attention(row)], [])
         front, body, extension = agent(report, "ar")
         self.assertEqual((front["slug"], front["name"]), ("ar", "AI Resources"))
-        self.assertEqual(front["skills"], ["find-tools", "find-skills", "agent-operating-standards",
-                                           "technology-research"])
+        self.assertEqual(front["skills"], [*UNIVERSAL, "agent-operating-standards", "technology-research"])
         self.assertTrue(body)
         self.assertEqual((front["role"], extension["role"]), ("general", "general"))
         stub, _ = frontmatter(written(report)["skills/technology-research/SKILL.md"])

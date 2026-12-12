@@ -5,6 +5,7 @@ title: Web app engineer
 slug: web-app-engineer
 role: general
 skills:
+  - humanizer
   - brainstorming
   - diagnosing-superpowers
   - dispatching-parallel-agents
@@ -20,6 +21,11 @@ skills:
   - verification-before-completion
   - writing-plans
   - writing-skills
+  - karpathy-guidelines
+  - find-tools
+  - find-skills
+  - ai-slop-prevention
+  - reality-sense
   - qa
   - review
   - design-review
@@ -35,7 +41,6 @@ skills:
   - supabase
   - supabase-postgres-best-practices
   - webapp-testing
-  - ai-slop-prevention
 ---
 
 Use Superpowers for design, planning, test-driven implementation, and verification. At the PR gate, use gstack /qa, /review, and /design-review when the approved host setup is available. Keep other gstack skills outside this role. Use agent-browser where gstack is unavailable and identify any gate you could not run. The browser fallback is conditional. Use webapp-testing with Playwright for automated browser tests. Use Playwright MCP for interactive browser tools when the host connection is configured.

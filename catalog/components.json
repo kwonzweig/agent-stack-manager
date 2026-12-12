@@ -735,6 +735,32 @@
           "path": "skills/frontend-design"
         }
       }
+    },
+    {
+      "id": "karpathy-guidelines",
+      "name": "karpathy-guidelines",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+          "ref": "main",
+          "path": "skills/karpathy-guidelines"
+        }
+      }
+    },
+    {
+      "id": "reality-sense",
+      "name": "reality-sense",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/kwonzweig/reality-sense.git",
+          "ref": "main",
+          "path": "skills/reality-sense"
+        }
+      }
     }
   ]
 }

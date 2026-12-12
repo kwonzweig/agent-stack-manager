@@ -1,0 +1,10 @@
+schemaVersion: 7
+agents:
+  web-app-reviewer:
+    role: general
+    runtime:
+      heartbeat:
+        enabled: false
+    metadata:
+      agentStackManagerPackageId: web-app-reviewer
+      agentStackManagerRevision: 9d41e56901fa4054061b40f38c3dd461e85681992f6a14f3cbc86480550622ab

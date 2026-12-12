@@ -1,0 +1,59 @@
+name: web-app-reviewer
+version: 0.1.0
+description: Review and test web app changes before merge, against what the human
+  asked for and on the running app.
+targets:
+- claude
+- codex
+dependencies:
+  apm:
+  - git: https://github.com/garrytan/gstack.git
+    ref: main
+    path: review
+  - git: https://github.com/garrytan/gstack.git
+    ref: main
+    path: qa
+  - git: https://github.com/garrytan/gstack.git
+    ref: main
+    path: design-review
+  - git: https://github.com/anthropics/skills.git
+    ref: main
+    path: skills/webapp-testing
+  - git: https://github.com/kwonzweig/ai-slop-prevention.git
+    ref: main
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/react-start/skills/react-start
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/server-functions
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/server-routes
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/auth-server-primitives
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/deployment
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/execution-model
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/middleware
+  - git: https://github.com/shadcn-ui/ui.git
+    ref: main
+    path: skills/shadcn
+  - git: https://github.com/supabase/agent-skills.git
+    ref: main
+    path: skills/supabase
+  - git: https://github.com/supabase/agent-skills.git
+    ref: main
+    path: skills/supabase-postgres-best-practices
+x-preset-labels:
+  title: Web app reviewer
+  kind: preset

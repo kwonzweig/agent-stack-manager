@@ -722,6 +722,19 @@
           "path": ".claude/skills/ui-ux-pro-max"
         }
       }
+    },
+    {
+      "id": "anthropics-frontend-design",
+      "name": "frontend-design",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/anthropics/skills.git",
+          "ref": "main",
+          "path": "skills/frontend-design"
+        }
+      }
     }
   ]
 }

@@ -24,7 +24,9 @@ class StoreTests(unittest.TestCase):
         catalog.mkdir()
         (catalog / "components.json").write_bytes((ROOT / "catalog/components.json").read_bytes())
         self.store = Store(self.root)
-        self.catalog = {row["name"]: row for row in self.store.catalog()["items"]}
+        # frontend-design is in the catalog twice, as a plugin and as a repository skill. By name these tests mean the plugin.
+        self.catalog = {row["name"]: row for row in self.store.catalog()["items"]
+                        if row["id"] != "anthropics-frontend-design"}
 
     def create(self, title="Checkout engineer", names=(), **changes):
         return self.store.create({

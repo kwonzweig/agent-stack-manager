@@ -76,6 +76,7 @@ To review a captured private inventory alongside the shared presets, use a separ
 - **Web app engineer** ([package](packages/web-app-engineer), [export](exports/paperclip/web-app-engineer)) builds and reviews web apps.
 - **Web app engineer (spec-first)** ([package](packages/web-app-engineer-spec), [export](exports/paperclip/web-app-engineer-spec)) writes the spec from the request, builds test-first and verifies on the running app.
 - **Web App Engineer (UI/UX Pro Max)** ([package](packages/web-app-engineer-ui-ux-pro-max), [export](exports/paperclip/web-app-engineer-ui-ux-pro-max)) designs and implements editor interactions with UI/UX Pro Max.
+- **Web app reviewer** ([package](packages/web-app-reviewer), [export](exports/paperclip/web-app-reviewer)) reviews and tests web app changes before merge, against what the human asked for.
 - **Claude Code Discord Bridge for Paperclip** ([package](packages/claude-code-discord-bridge-for-paperclip), [export](exports/paperclip/claude-code-discord-bridge-for-paperclip)) runs as a Discord bot and delegates requests to Paperclip companies.
 
 ## Development

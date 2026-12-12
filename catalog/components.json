@@ -579,6 +579,149 @@
           "marketplace": "claude-plugins-official"
         }
       }
+    },
+    {
+      "id": "mattpocock-to-spec",
+      "name": "to-spec",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/to-spec"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-to-tickets",
+      "name": "to-tickets",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/to-tickets"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-implement",
+      "name": "implement",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/implement"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-tdd",
+      "name": "tdd",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/tdd"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-code-review",
+      "name": "code-review",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/code-review"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-grill-with-docs",
+      "name": "grill-with-docs",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/grill-with-docs"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/diagnosing-bugs"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-domain-modeling",
+      "name": "domain-modeling",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/domain-modeling"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-codebase-design",
+      "name": "codebase-design",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/codebase-design"
+        }
+      }
+    },
+    {
+      "id": "mattpocock-pr",
+      "name": "pr",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/mattpocock/skills.git",
+          "ref": "main",
+          "path": "skills/engineering/pr"
+        }
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+          "ref": "main",
+          "path": ".claude/skills/ui-ux-pro-max"
+        }
+      }
     }
   ]
 }

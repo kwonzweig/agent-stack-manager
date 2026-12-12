@@ -1,0 +1,81 @@
+name: web-app-engineer-spec
+version: 0.1.0
+description: Write the spec from the request, build each slice test-first, and verify
+  it on the running app.
+targets:
+- claude
+- codex
+dependencies:
+  apm:
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/to-spec
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/to-tickets
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/implement
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/tdd
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/code-review
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/grill-with-docs
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/diagnosing-bugs
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/domain-modeling
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/codebase-design
+  - git: https://github.com/mattpocock/skills.git
+    ref: main
+    path: skills/engineering/pr
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/react-start/skills/react-start
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/server-functions
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/server-routes
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/auth-server-primitives
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/deployment
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/execution-model
+  - git: https://github.com/TanStack/router.git
+    ref: main
+    path: packages/start-client-core/skills/start-core/middleware
+  - git: https://github.com/shadcn-ui/ui.git
+    ref: main
+    path: skills/shadcn
+  - git: https://github.com/supabase/agent-skills.git
+    ref: main
+    path: skills/supabase
+  - git: https://github.com/supabase/agent-skills.git
+    ref: main
+    path: skills/supabase-postgres-best-practices
+  - git: https://github.com/anthropics/skills.git
+    ref: main
+    path: skills/webapp-testing
+  - git: https://github.com/kwonzweig/ai-slop-prevention.git
+    ref: main
+  mcp: []
+x-preset-labels:
+  title: Web app engineer (spec-first)
+  kind: preset

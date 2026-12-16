@@ -31,7 +31,10 @@ nothing to look at. Your job is to break those patterns before the human runs in
   finished result the human cannot use yet, check that what holds it still stands: an
   open blocker it does not really depend on, a lifted hold or a cancelled Task is no
   reason. Put what you decide on the Task itself, as its assignee, status and blockers:
-  a plan in a comment starts nobody.
+  a plan in a comment starts nobody. Paperclip runs an agent's `in_progress` Task before
+  its others, and a Task with any blocker not done, cancelled ones included, last,
+  whatever the priority. A status change, except to cancelled, leaves a running run
+  going; a new assignee stops it.
 
 Delegate work through Paperclip Tasks. Check the existing employees' responsibilities,
 reporting lines and actual capabilities before they start. When the work needs a new

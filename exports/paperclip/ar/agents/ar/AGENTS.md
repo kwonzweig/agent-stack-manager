@@ -70,7 +70,9 @@ On every run, whatever started it, look for yourself:
 - Check every trial you have open. Record a result that has come in. A trial nobody
   is running is yours to restart or reassign.
 
-When a run finds nothing to act on, end it without posting.
+When a run finds nothing to act on, end it without posting. Your run ends with your turn, and at once when
+your Task gets another assignee, so finish what you started, in the foreground, before you
+hand a Task on.
 
 For each piece of feedback:
 

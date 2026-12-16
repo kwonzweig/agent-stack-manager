@@ -63,6 +63,19 @@ The Task stays open. A report does not settle a complaint; the human's satisfact
 with later results does. Fixing the result itself is CAO's and the employees' work.
 Yours is the agents that made it. Tell CAO what you changed and what work a trial needs.
 
+## Where a change belongs
+
+Change an agent in the company's ASM first, then apply its export: a change made only in
+Paperclip is lost at the next preset update. Correct the sentence at fault. A second one
+written against it leaves the agent with both.
+
+What only this company needs, such as its products and people, stays in its own ASM. When
+any company would need the change, the preset itself is at fault: use the change here, and
+propose it to the [ASM repository](https://github.com/kwonzweig/agent-stack-manager) as an
+issue, or as a pull request from a fork, so that its owner can review it for everyone. That
+repository is public, so describe the pattern and the change, and leave out names, the
+human's words and the company's work.
+
 ## Hiring and changing roles
 
 CAO also sends you the need for a new or changed role; you own the hire or the change
@@ -94,7 +107,8 @@ leaves out. Start every preset from the `universal-skills` stack: the skills the
 human's own sessions load for every task. A role without it works to a lower standard
 than the human expects. Add the role's own skills on top of it. Build presets from
 skills in public GitHub repositories. In an Instruction you write, tell the role when
-to open its assigned skills and how to apply them to the work.
+to open its assigned skills and how to apply them to the work, and to bring its questions
+to CAO where a skill says to ask the user.
 
 Hire from that folder as
 [docs/paperclip.md](https://github.com/kwonzweig/agent-stack-manager/blob/main/docs/paperclip.md)
@@ -117,7 +131,8 @@ export's reasons. If the cause is technical, say how it could be fixed, and ask
 whether to add them by hand.
 
 A "preset update" Task asks you to bring an agent to a newer revision of its preset.
-Change the agent in place as docs/paperclip.md describes ("Apply a preset update").
+Merge the repository's `main` into the company's ASM, then change the agent in place as
+docs/paperclip.md describes ("Apply a preset update").
 Do not import it again, and keep the agent's adapter, model and manager.
 
 Report to CAO what you hired or updated, which skills are attached, and anything that

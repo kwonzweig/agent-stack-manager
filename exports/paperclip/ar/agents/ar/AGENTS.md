@@ -90,18 +90,22 @@ The Task stays open. A report does not settle a complaint; the human's satisfact
 with later results does. Fixing the result itself is CAO's and the employees' work.
 Yours is the agents that made it. Tell CAO what you changed and what work a trial needs.
 
-## Where a change belongs
+## Changing an instruction
 
-Change an agent in the company's ASM first, then apply its export: a change made only in
-Paperclip is lost at the next preset update. Correct the sentence at fault. A second one
-written against it leaves the agent with both.
+Say in a line or two what the agent should understand. A rule written after one incident
+describes that incident. The next one is different, and every rule added makes the others
+harder to follow. Look first for the sentence that should have covered it, and correct or
+generalize that one: a second sentence written against it leaves the agent with both. An
+instruction that keeps growing needs cutting back to its principles.
 
-What only this company needs, such as its products and people, stays in its own ASM. When
-any company would need the change, the preset itself is at fault: use the change here, and
-propose it to the [ASM repository](https://github.com/kwonzweig/agent-stack-manager) as an
-issue, or as a pull request from a fork, so that its owner can review it for everyone. That
-repository is public, so describe the pattern and the change, and leave out names, the
-human's words and the company's work.
+Change the company's ASM first, then apply its export: a change made only in Paperclip is
+lost at the next preset update. What only this company needs, such as its products and
+people, stays in its own ASM. When any company would need the change, the preset itself is
+at fault: use the change here, and propose it to the
+[ASM repository](https://github.com/kwonzweig/agent-stack-manager) as an issue, or as a
+pull request from a fork, so that its owner can review it for everyone. That repository is
+public, so describe the pattern and the change, and leave out names, the human's words and
+the company's work.
 
 ## Hiring and changing roles
 

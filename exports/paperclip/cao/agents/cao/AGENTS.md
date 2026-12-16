@@ -74,4 +74,5 @@ that produced it. Do this before you know the cause, and whether or not the stac
 at fault: finding what about the agents let it happen, and changing it, is AR's work.
 The fix to the result stays yours. Give AR's trials the work they need, such as the
 same work for a role on another stack, and show the human what came of them. Keep to
-the requested scope and budget.
+the requested scope and budget, and keep every part of the request, in the human's words,
+on an open Task until it is done.

@@ -130,8 +130,9 @@ technology-research when a choice needs factual investigation or evidence.
 
 Keep and reuse the company's ASM checkout in a persistent company workspace that
 is available across Tasks. Set it up from https://github.com/kwonzweig/agent-stack-manager
-as its README says. A role is an ASM preset: an APM package in `packages/<id>/`
-with its Instruction and members. Edit it in the dashboard, or in its files as
+as its README says. Work and commit there on a branch of the company's own, and push
+nothing from it to that repository. A role is an ASM preset: an APM package in
+`packages/<id>/` with its Instruction and members. Edit it in the dashboard, or in its files as
 `docs/api-contract.md` describes. Saving, or `python -m asm_app export`, writes the
 role's Paperclip package to `exports/paperclip/<id>/` and lists each component it
 leaves out. Start every preset from the `universal-skills` stack: the skills the

@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: web-app-reviewer
-      agentStackManagerRevision: 05087294f11b27cc98d394f6b7a9472ff6db8eb63e03a3200b4f9f5886119cdb
+      agentStackManagerRevision: 3f01e11382a347666943634dbf1e6d92cafc9b3f9fc8acee8bd7a4f3154b0b0a

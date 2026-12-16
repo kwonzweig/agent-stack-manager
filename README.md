@@ -80,6 +80,8 @@ To review a captured private inventory alongside the shared presets, use a separ
 - **Web app reviewer** ([package](packages/web-app-reviewer), [export](exports/paperclip/web-app-reviewer)) reviews and tests web app changes before merge, against what the human asked for.
 - **Claude Code Discord Bridge for Paperclip** ([package](packages/claude-code-discord-bridge-for-paperclip), [export](exports/paperclip/claude-code-discord-bridge-for-paperclip)) runs as a Discord bot and delegates requests to Paperclip companies.
 
+A company changes its own copy of a preset in its own checkout. When any company would need the change, propose it here with a [Preset change](https://github.com/kwonzweig/agent-stack-manager/issues/new?template=preset_change.yml) issue, or a pull request from a fork.
+
 ## Development
 
 ```sh

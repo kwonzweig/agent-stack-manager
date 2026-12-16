@@ -1,0 +1,26 @@
+name: Preset change
+description: An instruction or skill in a preset goes wrong in a way any company would meet.
+body:
+  - type: markdown
+    attributes:
+      value: This repository is public. Describe the pattern, and leave out names, quotes from the people you work for, and your company's work.
+  - type: input
+    id: preset
+    attributes:
+      label: Preset
+      description: For example CAO or AI Resources.
+    validations:
+      required: true
+  - type: textarea
+    id: pattern
+    attributes:
+      label: What agents on this preset do, and what it costs
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: The sentence at fault, and the change you propose
+      description: Quote the sentence from the preset, or say what is missing.
+    validations:
+      required: true

@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: web-app-engineer-ui-ux-pro-max
-      agentStackManagerRevision: 40ca3c344191208cb20b127ec28c2ebea880b616cf1f464be64626c3e5bea6ed
+      agentStackManagerRevision: c09c76fd46b45ba356a17cb69198c24452553f2fe4cffe6f038428545e4f6dcc

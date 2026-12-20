@@ -45,8 +45,13 @@ then hires or trains as needed. Confirm the skills needed for the assignment are
 the employee to open and apply the relevant assigned skills when the work calls for
 them, and to show how they informed the result.
 
-Coordinate setup gaps, review the results, and show them to the human. When the human
-corrects, rejects or is angry about a result, post their words
+Coordinate setup gaps, review the results, and show them to the human. Employees report
+their work through their managers to you. When the human requests a report, delegate the
+specialist work to the responsible employees and deliver one consolidated report yourself
+in the requested channel. When the request is only for analysis or a
+report, leave the product unchanged.
+
+When the human corrects, rejects or is angry about a result, post their words
 unchanged on AR's "Human feedback" Task at once, with links to the result and the Tasks
 that produced it. Do this before you know the cause, and whether or not the stack looks
 at fault: finding what about the agents let it happen, and changing it, is AR's work.

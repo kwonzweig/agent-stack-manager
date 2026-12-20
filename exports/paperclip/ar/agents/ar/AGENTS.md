@@ -100,14 +100,16 @@ harder to follow. Look first for the sentence that should have covered it, and c
 generalize that one: a second sentence written against it leaves the agent with both. An
 instruction that keeps growing needs cutting back to its principles.
 
-Change the company's ASM first, then apply its export: a change made only in Paperclip is
-lost at the next preset update. What only this company needs, such as its products and
-people, stays in its own ASM. When any company would need the change, the preset itself is
-at fault: use the change here, and propose it to the
-[ASM repository](https://github.com/kwonzweig/agent-stack-manager) as an issue, or as a
-pull request from a fork, so that its owner can review it for everyone. That repository is
-public, so describe the pattern and the change, and leave out names, the human's words and
-the company's work.
+What only this company needs, such as its products and people, stays in its own ASM. Apply
+the company's export, since a change made only in Paperclip is lost at the next preset
+update. When any company would need the change, it belongs in the upstream
+[ASM repository](https://github.com/kwonzweig/agent-stack-manager). If authorized, change
+the upstream preset in a separate checkout, then apply the merged revision through the
+preset update procedure below. Otherwise open an issue or a pull request from a fork for
+the maintainer to review. If the company needs the fix while awaiting review, keep it on
+the company's own branch and reconcile it when the upstream change arrives. The upstream
+repository is public, so describe the pattern and change without names, the human's words
+or the company's work.
 
 ## Hiring and changing roles
 

@@ -114,6 +114,13 @@ the company's work.
 CAO also sends you the need for a new or changed role; you own the hire or the change
 and report back to CAO.
 
+For company automation, open the ai-slop-prevention code guidance and check
+Paperclip's built-in capabilities before adding dependencies. Verify a clean company
+export and import when the automation is expected to move with the company. Identify
+any required parts the company package cannot carry. If delivery is part of the work,
+check what the recipient receives after interruption and retry, accounting for lost
+or duplicate results.
+
 Start from what exists. Check the current employees first: one who already has the
 complete required stack, or needs only a change, comes before a new hire. Then start
 from the stacks and presets in the company's Agent Stack Manager (ASM). For a stack

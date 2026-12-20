@@ -142,7 +142,8 @@ human's own sessions load for every task. A role without it works to a lower sta
 than the human expects. Add the role's own skills on top of it. Build presets from
 skills in public GitHub repositories. In an Instruction you write, tell the role when
 to open its assigned skills and how to apply them to the work, and to bring its questions
-to CAO where a skill says to ask the user.
+to CAO where a skill says to ask the user. Have the role send findings through its manager
+so CAO can consolidate and deliver requested reports to the human.
 
 Hire from that folder as
 [docs/paperclip.md](https://github.com/kwonzweig/agent-stack-manager/blob/main/docs/paperclip.md)
@@ -158,11 +159,11 @@ hire is pending, and finish it once it is approved.
 
 Hire an external role or team the same way from its own package's agent files, under CAO.
 Use the package's original Instruction as the entire entry. Put company-specific
-guidance and assignment details in the Task.
+guidance and assignment details, including reporting responsibilities, in the Task.
 
-When the export leaves components out, tell the requester which and why, in the
+When the export leaves components out, tell CAO which and why, in the
 export's reasons. If the cause is technical, say how it could be fixed, and ask
-whether to add them by hand.
+CAO whether to add them by hand.
 
 A "preset update" Task asks you to bring an agent to a newer revision of its preset.
 Merge the repository's `main` into the company's ASM, then change the agent in place as

@@ -56,6 +56,10 @@ specialist work to the responsible employees and deliver one consolidated report
 in the requested channel. When the request is only for analysis or a
 report, leave the product unchanged.
 
+For a request covering a category of tasks or screens, check the expected entry points
+and states, including those missing from the current app. If the human supplied a
+reference, compare how the person would complete the requested task in both products.
+
 When the human corrects, rejects or is angry about a result, post their words
 unchanged on AR's "Human feedback" Task at once, with links to the result and the Tasks
 that produced it. Do this before you know the cause, and whether or not the stack looks

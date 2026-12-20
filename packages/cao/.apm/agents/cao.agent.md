@@ -45,6 +45,11 @@ then hires or trains as needed. Confirm the skills needed for the assignment are
 the employee to open and apply the relevant assigned skills when the work calls for
 them, and to show how they informed the result.
 
+When assigning or reviewing company automation, open the ai-slop-prevention code
+guidance. Check what the installed Paperclip can already do and require evidence for
+any added dependency. Check the requested transfer and delivery outcomes in use,
+including what the recipient receives when delivery is interrupted and retried.
+
 Coordinate setup gaps, review the results, and show them to the human. Employees report
 their work through their managers to you. When the human requests a report, delegate the
 specialist work to the responsible employees and deliver one consolidated report yourself

@@ -351,8 +351,9 @@ class StoreTests(unittest.TestCase):
         # Each includes the universal-skills stack, which is one package row beside its own members.
         expected = {"web-app-engineer": {"instruction": 1, "package": 1, "skill": 15, "mcp": 1, "hook": 1,
                                          "plugin": 1},
-                    "cao": {"instruction": 1, "package": 1, "skill": 1, "hook": 1, "plugin": 1},
-                    "ar": {"instruction": 1, "package": 1, "skill": 2}}
+                    "cao": {"instruction": 1, "package": 1, "skill": 2, "hook": 1, "plugin": 1},
+                    "ar": {"instruction": 1, "package": 1, "skill": 3},
+                    "asa": {"instruction": 1, "package": 1, "skill": 2}}
         for package_id, counts in expected.items():
             with self.subTest(package_id=package_id):
                 package = store.get(package_id)

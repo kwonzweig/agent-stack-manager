@@ -1,0 +1,10 @@
+schemaVersion: 7
+agents:
+  asa:
+    role: general
+    runtime:
+      heartbeat:
+        enabled: false
+    metadata:
+      agentStackManagerPackageId: asa
+      agentStackManagerRevision: 4b31acf4f51370f62fba40ba7be703e12714c7687919501f5bddfa79ef45fba8

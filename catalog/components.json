@@ -469,6 +469,19 @@
       }
     },
     {
+      "id": "fix-ai-sabotage",
+      "name": "fix-ai-sabotage",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/kwonzweig/agent-stack-manager.git",
+          "ref": "main",
+          "path": "skills/fix-ai-sabotage"
+        }
+      }
+    },
+    {
       "id": "find-tools",
       "name": "find-tools",
       "kind": "skill",

@@ -278,8 +278,9 @@ UNIVERSAL = ["humanizer", "brainstorming", "diagnosing-superpowers", "dispatchin
              "test-driven-development", "using-git-worktrees", "using-superpowers",
              "verification-before-completion", "writing-plans", "writing-skills", "karpathy-guidelines",
              "find-tools", "find-skills", "ai-slop-prevention", "reality-sense"]
-ROLES = ("cao", "ar", "web-app-engineer", "web-app-engineer-spec", "web-app-engineer-ui-ux-pro-max",
+ROLES = ("cao", "ar", "asa", "web-app-engineer", "web-app-engineer-spec", "web-app-engineer-ui-ux-pro-max",
          "web-app-reviewer")
+COMPANY_SKILLS = [*UNIVERSAL, "agent-operating-standards", "fix-ai-sabotage"]
 
 
 class RepositoryTests(unittest.TestCase):
@@ -311,7 +312,7 @@ class RepositoryTests(unittest.TestCase):
     def test_cao_exports_the_universal_skills_and_its_own_with_a_root_path_for_humanizer(self):
         report = paperclip.convert(Store(ROOT).get("cao"), root=ROOT)
         front, _, extension = agent(report, "cao")
-        self.assertEqual(front["skills"], [*UNIVERSAL, "agent-operating-standards"])
+        self.assertEqual(front["skills"], COMPANY_SKILLS)
         self.assertEqual((front["role"], extension["role"]), ("general", "general"))
         source = frontmatter(written(report)["skills/humanizer/SKILL.md"])[0]["metadata"]["sources"][0]
         self.assertEqual((source["path"], source["url"]), (".", "https://github.com/blader/humanizer/tree/main"))
@@ -322,7 +323,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertEqual([row["id"] for row in report["items"] if paperclip.needs_attention(row)], [])
         front, body, extension = agent(report, "ar")
         self.assertEqual((front["slug"], front["name"]), ("ar", "AI Resources"))
-        self.assertEqual(front["skills"], [*UNIVERSAL, "agent-operating-standards", "technology-research"])
+        self.assertEqual(front["skills"], [*COMPANY_SKILLS, "technology-research"])
         self.assertTrue(body)
         self.assertEqual((front["role"], extension["role"]), ("general", "general"))
         stub, _ = frontmatter(written(report)["skills/technology-research/SKILL.md"])
@@ -332,6 +333,26 @@ class RepositoryTests(unittest.TestCase):
             "url": "https://github.com/kwonzweig/agent-stack-manager/tree/main/packages/ar/.apm/skills/technology-research"}])
         self.assertEqual(stub["name"], "technology-research")
         self.assertTrue(stub["description"])
+
+    def test_asa_exports_its_skills(self):
+        report = paperclip.convert(Store(ROOT).get("asa"), root=ROOT)
+        self.assertEqual([row["id"] for row in report["items"] if paperclip.needs_attention(row)], [])
+        front, _, _ = agent(report, "asa")
+        self.assertEqual((front["slug"], front["name"]), ("asa", "AI Slop Auditor"))
+        self.assertEqual(front["skills"], COMPANY_SKILLS)
+
+    def test_company_roles_export_the_recovery_skill_and_leave_timer_setup_to_the_importer(self):
+        for slug in ("cao", "ar", "asa"):
+            with self.subTest(slug):
+                report = paperclip.convert(Store(ROOT).get(slug), root=ROOT)
+                _, body, extension = agent(report, slug)
+                self.assertEqual(extension["runtime"], {"heartbeat": {"enabled": False}})
+                for field in ("PAPERCLIP_WAKE_REASON=heartbeat_timer", "intervalSec", "resultJson.summary"):
+                    self.assertEqual(field in body, slug in ("ar", "asa"), field)
+                stub, _ = frontmatter(written(report)["skills/fix-ai-sabotage/SKILL.md"])
+                source, = stub["metadata"]["sources"]
+                self.assertEqual((source["kind"], source["repo"], source["path"], source["trackingRef"]),
+                                 ("github-dir", "kwonzweig/agent-stack-manager", "skills/fix-ai-sabotage", "main"))
 
     def test_presets_own_skill_tracks_this_repositorys_main(self):
         (self.root / "pyproject.toml").write_text(

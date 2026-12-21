@@ -12,6 +12,9 @@ dependencies:
   - git: https://github.com/kwonzweig/agent-operating-standards.git
     ref: main
     path: skills/agent-operating-standards
+  - git: https://github.com/kwonzweig/agent-stack-manager.git
+    ref: main
+    path: skills/fix-ai-sabotage
   mcp: []
 x-preset-labels:
   title: AI Resources

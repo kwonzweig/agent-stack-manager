@@ -1,0 +1,20 @@
+name: asa
+version: 0.1.0
+description: Audit work independently for missed requirements and waste. Report findings
+  to CAO and verify the fixes.
+targets:
+- claude
+- codex
+dependencies:
+  apm:
+  - ../universal-skills
+  - git: https://github.com/kwonzweig/agent-operating-standards.git
+    ref: main
+    path: skills/agent-operating-standards
+  - git: https://github.com/kwonzweig/agent-stack-manager.git
+    ref: main
+    path: skills/fix-ai-sabotage
+  mcp: []
+x-preset-labels:
+  title: AI Slop Auditor
+  kind: preset

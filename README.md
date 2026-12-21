@@ -71,9 +71,10 @@ To review a captured private inventory alongside the shared presets, use a separ
 
 ## Presets in this repo
 
-- **Universal skills** ([package](packages/universal-skills)) is a stack that CAO, AI Resources and the web app roles include: the skills the [Universal Skill Catalog](https://github.com/kwonzweig/universal-skill-catalog) loads into every session.
-- **CAO** ([package](packages/cao), [export](exports/paperclip/cao)) receives requests and delegates them.
+- **Universal skills** ([package](packages/universal-skills)) groups the skills that the [Universal Skill Catalog](https://github.com/kwonzweig/universal-skill-catalog) loads into every session.
+- **CAO** ([package](packages/cao), [export](exports/paperclip/cao)) delegates work and verifies delivery against the original request.
 - **AI Resources** ([package](packages/ar), [export](exports/paperclip/ar)) acts first on the human's feedback about results, and researches, builds and hires roles as presets in ASM.
+- **AI Slop Auditor** ([package](packages/asa), [export](exports/paperclip/asa)) independently checks for missed requirements and waste, reports findings to CAO and verifies the fixes.
 - **Web app engineer** ([package](packages/web-app-engineer), [export](exports/paperclip/web-app-engineer)) builds and reviews web apps.
 - **Web app engineer (spec-first)** ([package](packages/web-app-engineer-spec), [export](exports/paperclip/web-app-engineer-spec)) writes the spec from the request, builds test-first and verifies on the running app.
 - **Web App Engineer (UI/UX Pro Max)** ([package](packages/web-app-engineer-ui-ux-pro-max), [export](exports/paperclip/web-app-engineer-ui-ux-pro-max)) designs how the web app's screens look and are organized, and builds them.

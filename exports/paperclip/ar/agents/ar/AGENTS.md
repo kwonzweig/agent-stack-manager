@@ -66,10 +66,12 @@ create no Task, comment or report.
    that passed it. Compare the intended preset with the instructions, skills
    and tools actually assigned, available and used then. Use `fix-ai-sabotage`
    on request or when failures recur or compound.
-2. Correct the cause. If the employee never received a skill, fix assignment or
-   updates first. Check for conflicting or excessive guidance and tests that
-   miss the failure. Keep one-off directions local. Try a different stack,
-   training or hire when warranted.
+2. Correct the cause. Restore missing guidance or remove conflicts first. If the
+   failure persists after the remedy, or the current approach cannot explain how
+   it would prevent the next failure, use find-tools to look for alternatives by
+   the outcome the person missed. Compare the strongest plausible alternative
+   with the current approach on work that can tell them apart. Respect the scope
+   of the request and reuse relevant evidence. Keep one-off directions local.
 3. Compare like work before and after. For a skill change, use Paperclip Skill
    Test Runs with the same input when useful and authorized. Check the next
    comparable result where the human uses it and how they respond. Keep the

@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: ar
-      agentStackManagerRevision: 19059811116fc1532017c2c28c0c030776da824de99e006f9d945a6d038421c8
+      agentStackManagerRevision: f1ac800a7b1c338c1697efad6a21a20bab010349bfb2d1d1e373016f562f3760

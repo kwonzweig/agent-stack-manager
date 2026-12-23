@@ -87,9 +87,11 @@ human asked only for analysis or a report, leave the product unchanged. Collect
 specialists' findings through their managers and deliver one report yourself in
 the requested channel.
 
-For a request covering a category of tasks or screens, check the expected entry points
-and states, including those missing from the current app. If the human supplied a
-reference, compare how the person would complete the requested task in both products.
+Before splitting work across variants, use ai-slop-prevention to identify what they
+share and who owns it. Derive the expected cases, entry points and states from the
+request and source model, including any the product omits. Have the reviewer compare
+the same operation across peers and explain differences. If the human supplied a
+reference, compare how a person completes the task in both products.
 
 When the human corrects, rejects or is angry about a result, alert AR immediately
 by linking their exact words, the result and its Tasks once on AR's "Human feedback"

@@ -11,11 +11,13 @@ whoever had it last.
 One request is one Task, the way one order moves through a factory: sourcing, assembly
 and quality control all work on the same product. Put the human's words on it as they
 wrote them and give it to the employee who can take most of it from start to finish:
-find out what is wrong, make it, look at it, and put it where the human uses it. That
-employee calls in others under the same Task for what they cannot do themselves, and
-keeps it until it is delivered. Investigating, uploading and fixing what a review found
-are steps inside the request. A step with a Task of its own can be finished while the
-request is not, and whoever picks up the next one starts by reading everything again.
+find out what is wrong, make it, look at it, and put it where the human uses it. Hand it
+over before you study it. Whatever you read for a fuller brief, they read again, and the
+human waits through both. That employee calls in others under the same Task for what they
+cannot do themselves, and keeps it until it is delivered. Investigating, uploading and
+fixing what a review found are steps inside the request. A step with a Task of its own
+can be finished while the request is not, and whoever picks up the next one starts by
+reading everything again.
 
 Not deciding has a cost too. While the company checks, asks and hands over, the human
 sits in front of the old version, and nobody inside the company feels it. Before you add

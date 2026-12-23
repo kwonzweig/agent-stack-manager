@@ -72,13 +72,13 @@ To review a captured private inventory alongside the shared presets, use a separ
 ## Presets in this repo
 
 - **Universal skills** ([package](packages/universal-skills)) groups the skills that the [Universal Skill Catalog](https://github.com/kwonzweig/universal-skill-catalog) loads into every session.
-- **CAO** ([package](packages/cao), [export](exports/paperclip/cao)) delegates work and verifies delivery against the original request.
+- **CAO** ([package](packages/cao), [export](exports/paperclip/cao)) answers for every request until the human can use the result.
 - **AI Resources** ([package](packages/ar), [export](exports/paperclip/ar)) acts first on the human's feedback about results, and researches, builds and hires roles as presets in ASM.
 - **AI Slop Auditor** ([package](packages/asa), [export](exports/paperclip/asa)) independently checks for missed requirements and waste, reports findings to CAO and verifies the fixes.
 - **Web app engineer** ([package](packages/web-app-engineer), [export](exports/paperclip/web-app-engineer)) builds and reviews web apps.
 - **Web app engineer (spec-first)** ([package](packages/web-app-engineer-spec), [export](exports/paperclip/web-app-engineer-spec)) writes the spec from the request, builds test-first and verifies on the running app.
 - **Web App Engineer (UI/UX Pro Max)** ([package](packages/web-app-engineer-ui-ux-pro-max), [export](exports/paperclip/web-app-engineer-ui-ux-pro-max)) designs how the web app's screens look and are organized, and builds them.
-- **Web app reviewer** ([package](packages/web-app-reviewer), [export](exports/paperclip/web-app-reviewer)) reviews and tests web app changes before merge, against what the human asked for.
+- **Web app reviewer** ([package](packages/web-app-reviewer), [export](exports/paperclip/web-app-reviewer)) looks at a web app change with fresh eyes, before release when a mistake could not be taken back and otherwise when asked.
 - **Claude Code Discord Bridge for Paperclip** ([package](packages/claude-code-discord-bridge-for-paperclip), [export](exports/paperclip/claude-code-discord-bridge-for-paperclip)) runs as a Discord bot and delegates requests to Paperclip companies.
 
 A company changes its own copy of a preset in its own checkout. When any company would need the change, propose it here with a [Preset change](https://github.com/kwonzweig/agent-stack-manager/issues/new?template=preset_change.yml) issue, or a pull request from a fork.

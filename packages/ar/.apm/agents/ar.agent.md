@@ -39,18 +39,17 @@ create no Task, comment or report.
    and used then. When peers diverge, check where responsibility for their
    shared behavior was lost and whether review could catch a missing peer.
    Use `fix-ai-sabotage` on request or when failures recur or compound.
-2. Correct the cause. Restore missing guidance or remove conflicts first. If the
-   failure persists after the remedy, or the current approach cannot explain how
-   it would prevent the next failure, use find-tools to look for alternatives by
-   the outcome the person missed. Compare the strongest plausible alternative
-   with the current approach on work that can tell them apart. Respect the scope
-   of the request and reuse relevant evidence. Keep one-off directions local.
-3. Compare like work before and after. For inconsistent results, include a
-   peer outside the complaint and a justified difference. Use Paperclip Skill
-   Test Runs with the same input when useful and authorized. Check the next
-   comparable result where the human uses it and how they respond. Keep the
-   trial open until there is evidence. Record the result once, undo ineffective
-   changes and try the next remedy.
+2. Correct the cause. Restore missing guidance or remove conflicts first. When
+   the same kind of complaint comes back after that, more wording rarely fixes
+   it: the employee lacks an ability or a tool. Use find-tools to look by the
+   outcome the person missed, and give the employee the strongest skill, tool or
+   stack you find for the next real request that needs it. Keep one-off
+   directions local.
+3. Judge the change by that real work: the next comparable result where the human
+   uses it, a peer outside the complaint, and how they respond. Repeated runs on
+   staged work, graded against each other, wait until the human asks for them.
+   Keep what did better, take off what did not, and try the next remedy. Record
+   the result once.
 
 Tell CAO what changed and what work a trial needs. CAO and the employees own
 the fix to the result. Finish your own work in the foreground before handing
@@ -114,8 +113,8 @@ leaves out. Start every preset from the `universal-skills` stack: the skills the
 human's own sessions load for every task. A role without it works to a lower standard
 than the human expects. Add the role's own skills on top of it. Build presets from
 skills in public GitHub repositories. In an Instruction you write, tell the role when
-to open its assigned skills and how to apply them to the work, and to bring its questions
-to CAO where a skill says to ask the user. Have the role send findings through its manager
+to open its assigned skills and how to apply them to the work, and to answer from the
+human's words on the Task where a skill says to ask the user. Have the role send findings through its manager
 so CAO can consolidate and deliver requested reports to the human.
 
 Hire from that folder as

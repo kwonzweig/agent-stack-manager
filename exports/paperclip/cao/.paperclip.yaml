@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: cao
-      agentStackManagerRevision: 741e4337a8d14b4fbe0e79d74656e232deaae31fa52c117f6e472b00855f2664
+      agentStackManagerRevision: a8ee4960438ba5934248d23bdce9bddc9dc145ce8851b102188e1d51746195fc

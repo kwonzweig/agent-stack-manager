@@ -82,7 +82,7 @@ To review a captured private inventory alongside the shared presets, use a separ
 - **Marketer** ([package](packages/marketer), [export](exports/paperclip/marketer)) holds naming and marketing meetings with the human: researched candidates, every similar name already in use, and one recommendation.
 - **Claude Code Discord Bridge for Paperclip** ([package](packages/claude-code-discord-bridge-for-paperclip), [export](exports/paperclip/claude-code-discord-bridge-for-paperclip)) runs as a Discord bot and delegates requests to Paperclip companies.
 
-To work with one of these roles in a single session, ask the agent for it by name, for example "Work as the Marketer preset from kwonzweig/agent-stack-manager". It reads the package's instruction and opens the skills listed in `apm.yml` from their repositories as the instruction calls for them. Nothing is installed.
+To work with one of these roles in a single session, ask the agent for it by name, for example "Work as the Marketer preset from kwonzweig/agent-stack-manager". It reads `packages/<id>/.apm/agents/<id>.agent.md` and opens the skills listed in `packages/<id>/apm.yml` from their repositories as the instruction calls for them. Nothing is installed.
 
 A company changes its own copy of a preset in its own checkout. When any company would need the change, propose it here with a [Preset change](https://github.com/kwonzweig/agent-stack-manager/issues/new?template=preset_change.yml) issue, or a pull request from a fork.
 

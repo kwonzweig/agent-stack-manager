@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: marketer
-      agentStackManagerRevision: 0f258de48bfecb7f18635649f436cab866eff7e565cd7a6c7c24625f1fb6d900
+      agentStackManagerRevision: 20d3b7c51b7e4e32944aadf7b2cf9758a0712c1d287a1e382549806f9496f8b1

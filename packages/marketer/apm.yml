@@ -38,3 +38,4 @@ dependencies:
 x-preset-labels:
   title: Marketer
   kind: preset
+  icon: target

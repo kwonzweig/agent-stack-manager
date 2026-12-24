@@ -1,0 +1,41 @@
+name: marketer
+version: 0.1.0
+description: Hold naming and marketing meetings with the human. Bring researched candidates,
+  every similar name already in use, and one recommendation.
+targets:
+- claude
+- codex
+dependencies:
+  apm:
+  - ../universal-skills
+  - git: https://github.com/coreyhaines31/marketingskills.git
+    ref: main
+    path: skills/product-marketing
+  - git: https://github.com/coreyhaines31/marketingskills.git
+    ref: main
+    path: skills/customer-research
+  - git: https://github.com/coreyhaines31/marketingskills.git
+    ref: main
+    path: skills/marketing-psychology
+  - git: https://github.com/coreyhaines31/marketingskills.git
+    ref: main
+    path: skills/marketing-council
+  - git: https://github.com/tance-mang/chinese-webnovel-skills.git
+    ref: main
+    path: skills/title
+  - git: https://github.com/manalens/game-marketing-skills.git
+    ref: main
+    path: skills/launch/game-name-check
+  - git: https://github.com/manalens/game-marketing-skills.git
+    ref: main
+    path: skills/launch/steam-capsules
+  - git: https://github.com/manalens/game-marketing-skills.git
+    ref: main
+    path: skills/launch/steam-tags
+  - git: https://github.com/manalens/game-marketing-skills.git
+    ref: main
+    path: skills/launch/steam-page-review
+x-preset-labels:
+  title: Marketer
+  kind: preset
+  icon: target

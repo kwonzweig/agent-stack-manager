@@ -774,6 +774,123 @@
           "path": "skills/reality-sense"
         }
       }
+    },
+    {
+      "id": "product-marketing",
+      "name": "product-marketing",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/coreyhaines31/marketingskills.git",
+          "ref": "main",
+          "path": "skills/product-marketing"
+        }
+      }
+    },
+    {
+      "id": "customer-research",
+      "name": "customer-research",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/coreyhaines31/marketingskills.git",
+          "ref": "main",
+          "path": "skills/customer-research"
+        }
+      }
+    },
+    {
+      "id": "marketing-psychology",
+      "name": "marketing-psychology",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/coreyhaines31/marketingskills.git",
+          "ref": "main",
+          "path": "skills/marketing-psychology"
+        }
+      }
+    },
+    {
+      "id": "marketing-council",
+      "name": "marketing-council",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/coreyhaines31/marketingskills.git",
+          "ref": "main",
+          "path": "skills/marketing-council"
+        }
+      }
+    },
+    {
+      "id": "webnovel-title",
+      "name": "title",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/tance-mang/chinese-webnovel-skills.git",
+          "ref": "main",
+          "path": "skills/title"
+        }
+      }
+    },
+    {
+      "id": "game-name-check",
+      "name": "game-name-check",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/manalens/game-marketing-skills.git",
+          "ref": "main",
+          "path": "skills/launch/game-name-check"
+        }
+      }
+    },
+    {
+      "id": "steam-capsules",
+      "name": "steam-capsules",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/manalens/game-marketing-skills.git",
+          "ref": "main",
+          "path": "skills/launch/steam-capsules"
+        }
+      }
+    },
+    {
+      "id": "steam-tags",
+      "name": "steam-tags",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/manalens/game-marketing-skills.git",
+          "ref": "main",
+          "path": "skills/launch/steam-tags"
+        }
+      }
+    },
+    {
+      "id": "steam-page-review",
+      "name": "steam-page-review",
+      "kind": "skill",
+      "apm": {
+        "section": "apm",
+        "value": {
+          "git": "https://github.com/manalens/game-marketing-skills.git",
+          "ref": "main",
+          "path": "skills/launch/steam-page-review"
+        }
+      }
     }
   ]
 }

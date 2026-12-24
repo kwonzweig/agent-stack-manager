@@ -79,7 +79,10 @@ To review a captured private inventory alongside the shared presets, use a separ
 - **Web app engineer (spec-first)** ([package](packages/web-app-engineer-spec), [export](exports/paperclip/web-app-engineer-spec)) writes the spec from the request, builds test-first and verifies on the running app.
 - **Web App Engineer (UI/UX Pro Max)** ([package](packages/web-app-engineer-ui-ux-pro-max), [export](exports/paperclip/web-app-engineer-ui-ux-pro-max)) designs how the web app's screens look and are organized, and builds them.
 - **Web app reviewer** ([package](packages/web-app-reviewer), [export](exports/paperclip/web-app-reviewer)) looks at a web app change with fresh eyes, before release when a mistake could not be taken back and otherwise when asked.
+- **Marketer** ([package](packages/marketer), [export](exports/paperclip/marketer)) holds naming and marketing meetings with the human: researched candidates, every similar name already in use, and one recommendation.
 - **Claude Code Discord Bridge for Paperclip** ([package](packages/claude-code-discord-bridge-for-paperclip), [export](exports/paperclip/claude-code-discord-bridge-for-paperclip)) runs as a Discord bot and delegates requests to Paperclip companies.
+
+To work with one of these roles in a single session, ask the agent for it by name, for example "Work as the Marketer preset from kwonzweig/agent-stack-manager". It reads the package's instruction and opens the skills listed in `apm.yml` from their repositories as the instruction calls for them. Nothing is installed.
 
 A company changes its own copy of a preset in its own checkout. When any company would need the change, propose it here with a [Preset change](https://github.com/kwonzweig/agent-stack-manager/issues/new?template=preset_change.yml) issue, or a pull request from a fork.
 

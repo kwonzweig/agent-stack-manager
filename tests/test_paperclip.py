@@ -279,7 +279,7 @@ UNIVERSAL = ["humanizer", "brainstorming", "diagnosing-superpowers", "dispatchin
              "verification-before-completion", "writing-plans", "writing-skills", "karpathy-guidelines",
              "find-tools", "find-skills", "ai-slop-prevention", "reality-sense"]
 ROLES = ("cao", "ar", "asa", "web-app-engineer", "web-app-engineer-spec", "web-app-engineer-ui-ux-pro-max",
-         "web-app-reviewer")
+         "web-app-reviewer", "marketer")
 COMPANY_SKILLS = [*UNIVERSAL, "agent-operating-standards", "fix-ai-sabotage"]
 
 

@@ -1,0 +1,10 @@
+schemaVersion: 7
+agents:
+  marketer:
+    role: general
+    runtime:
+      heartbeat:
+        enabled: false
+    metadata:
+      agentStackManagerPackageId: marketer
+      agentStackManagerRevision: 0f258de48bfecb7f18635649f436cab866eff7e565cd7a6c7c24625f1fb6d900

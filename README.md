@@ -57,7 +57,7 @@ The **Export** tab separates what an app supports from what ASM can produce for 
 | Paperclip | Company-package ZIP with an agent instruction and skill references | [Import the agent and configure its skill sources, adapter and permissions](docs/paperclip.md). |
 | CC Switch | JSON review for saved Codex and Claude Code selections in the preset and its stacks | Review eligible import links, repository registrations and items requiring their host's own route. [Format and limits](docs/api-contract.md#cc-switch-review). |
 
-A skill repository link registers a source in CC Switch; it does not install or enable its skills. Hooks, plugins and other unsupported items remain in the APM package. ASM does not scan your machine, apply configuration to apps, or confirm that an external import succeeded. Direct Claude Code/Codex deployment and reverse conversion are not implemented.
+A skill repository link registers a source in CC Switch. Hooks, plugins and other unsupported items remain in the APM package. The dashboard and exporters leave installed profiles alone. Projects with a reviewed minimum can separately [check and add missing user skills and the local WARUDO MCP](docs/minimum.md) for Codex or Claude Code.
 
 The dashboard reads the app support matrix from [catalog/consumers.json](catalog/consumers.json), whose entries link to each app's documentation. Export availability and omissions are assessed for each preset.
 

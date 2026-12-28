@@ -110,6 +110,14 @@ def connect(source, target):
         raise ValueError("Link target changed")
 
 
+def matching_copies(folder, rel, candidates):
+    original = folder / rel
+    if not original.is_file() or not original.resolve().is_relative_to(folder.resolve()):
+        return []
+    content = original.read_bytes().replace(b"\r\n", b"\n")
+    return [p for p in candidates if p.is_file() and p.read_bytes().replace(b"\r\n", b"\n") == content]
+
+
 def install_skills(specs, app, apply, home, codex, claude, fetch, inventory=()):
     roots = [home/".agents/skills", codex/"skills"] if app == "codex" else [claude/"skills"]
     selection = read_json(home/".personal-kit/skill-selection.json").get(app, {})
@@ -124,12 +132,17 @@ def install_skills(specs, app, apply, home, codex, claude, fetch, inventory=()):
             excluded.add(key)
         elif item.get("scope") in ("user", "system", "admin") and item.get("path"):
             plugins.setdefault(key, []).append(Path(item["path"]).parent)
-    report = dict(added=[], missing={}, problems=[], reused=0)
+    report = dict(added=[], missing={}, problems=[], reused=0, reusedRevisions={})
     paths = {}
     for repo, spec in specs.items():
         if "skills" not in spec:
             continue
         validate_repo(repo, spec["commit"])
+        previous = spec.get("reuseCommits", [])
+        if not isinstance(previous, list):
+            raise ValueError("Expected a list of reviewed revisions")
+        for rev in previous:
+            validate_repo(repo, rev)
         old_sources = []
         for old in prior.values():
             if old.get("url", "").removesuffix(".git").casefold() == (URL+repo).casefold():
@@ -185,12 +198,19 @@ def install_skills(specs, app, apply, home, codex, claude, fetch, inventory=()):
             folder = old_sources[0] if old_sources else fetch(repo, spec)
             verify_tree(folder, spec)
             for name, candidates in unknown.items():
-                original = folder/spec["skills"][name]
-                for path in candidates:
-                    if path.is_file() and (path.samefile(original) or
-                            path.read_bytes().replace(b"\r\n", b"\n") ==
-                            original.read_bytes().replace(b"\r\n", b"\n")):
-                        paths[name].append(path)
+                rel = spec["skills"][name]
+                paths[name] = matching_copies(folder, rel, candidates)
+                for rev in previous:
+                    if paths[name]:
+                        break
+                    # An older checkout can attest an existing file only. Never link from it.
+                    try:
+                        source = fetch(repo, {**spec, "commit": rev})
+                        paths[name] = matching_copies(source, rel, candidates)
+                    except (OSError, ValueError, subprocess.SubprocessError):
+                        continue
+                    if paths[name]:
+                        report["reusedRevisions"][name] = rev
                 if paths[name]:
                     report["reused"] += 1
                 else:

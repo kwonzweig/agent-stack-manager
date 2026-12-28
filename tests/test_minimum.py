@@ -100,3 +100,48 @@ class MinimumTests(unittest.TestCase):
         self.assertTrue(m.valid_source(self.origin, self.repo, self.rev))
         (self.origin / "skills/first/helper").write_text("changed")
         self.assertFalse(m.valid_source(self.origin, self.repo, self.rev))
+
+    def test_reviewed_older_copy_is_reused_but_never_installed(self):
+        from shutil import copytree
+        old = self.home / "previous"
+        copytree(self.origin / "skills", old / "skills")
+        first = self.local / "first/SKILL.md"
+        first.parent.mkdir(parents=True)
+        data = b"---\nname: first\n---\nEarlier instructions.\n"
+        first.write_bytes(data.replace(b"\n", b"\r\n"))
+        (old / self.skills["first"]).write_bytes(data)
+        older = "a" * 40
+        self.spec[self.repo]["reuseCommits"] = [older]
+        def install():
+            return m.install_skills(self.spec, "codex", True, self.home, self.local.parent,
+                                    self.home / ".claude",
+                                    lambda repo, spec: old if spec["commit"] == older else self.origin)
+        result, paths = install()
+        self.assertEqual(result["problems"], [])
+        self.assertEqual(result["added"], ["second"])
+        self.assertEqual(result["reusedRevisions"], {"first": older})
+        self.assertEqual(paths["first"], [first])
+        self.assertTrue((self.dest / self.skills["second"].removeprefix("skills/")).samefile(
+            self.origin / self.skills["second"]))
+        self.assertEqual(install()[0]["added"], [])
+        first.write_bytes(data + b"local change")
+        self.assertIn("Preserved occupied path: first", install()[0]["problems"])
+        self.assertEqual(first.read_bytes(), data + b"local change")
+        self.assertFalse((self.dest / "first").exists())
+
+    def test_reuse_never_checks_unreviewed_ref(self):
+        self.spec[self.repo]["reuseCommits"] = ["main"]
+        with self.assertRaises(ValueError):
+            self.run_for()
+        self.assertFalse(self.dest.exists())
+
+    def test_reviewed_older_source_not_fetched_on_empty_machine(self):
+        self.spec[self.repo]["reuseCommits"] = ["a" * 40]
+        requested = []
+        def fetch(repo, spec):
+            requested.append(spec["commit"])
+            return self.origin
+        result, _ = m.install_skills(self.spec, "codex", True, self.home, self.local.parent,
+                                     self.home / ".claude", fetch)
+        self.assertEqual(requested, [self.rev])
+        self.assertCountEqual(result["added"], ["first", "second"])

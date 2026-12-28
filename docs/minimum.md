@@ -17,6 +17,7 @@ Keep these three files in the consuming project. Review the source code before a
 * `packages/<preset>/apm.yml` holds the normal ASM dependencies and `x-app-selections`. Every published skill of a required repo must be selected for the target.
 * `minimum.yml` selects the minimum and reviewed GitHub commits, separate from branch-based exports. Required keys are shown below. Optional `stackPins` uses the same format as `required` for sources inherited from a stack. Set `manager.includePublishedSkills` to true to include the manager's own published skills at its revision.
 * `expected.json` maps each owner/repo to its `commit` and a `skills` object mapping the declared name to `skills/<name>/SKILL.md` or `SKILL.md`. Generate this list from each reviewed tree. A mirror of the root skill counts once. The installer checks the publication layout before exposing a new checkout. Invalid or ambiguous source lists stop the check.
+* For a repo with older installations and no receipts, you can add a `reuseCommits` array of reviewed full commit IDs to its entry in `expected.json`. During application, ASM compares an occupied skill file at the same relative path with those revisions. Only CRLF differences are ignored. Matches appear in `skills.reusedRevisions`. Missing skills always come from the primary commit. Local edits stay in place and appear in the conflict report.
 
 ```yaml
 preset: example

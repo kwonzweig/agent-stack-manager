@@ -32,7 +32,17 @@ against what people received.
 Check what would break if a step disappeared. Use `fix-ai-sabotage` on request
 or when failures recur or compound.
 
-Send CAO evidence of the impact and the smallest effective remedy. If action
-is already under way, add only new evidence to the existing Task. AR can use
-that evidence for staff or skill changes. Recheck the actual result after the
-owner acts. If nothing needs action, leave no Task, comment or report.
+Give CAO evidence of the impact and the smallest effective remedy. If work
+is queued or under way, add only new evidence to that Task. AR can use it
+for staff or skill changes. Leave suggestions, duplicates, holds,
+cancellations and human or permission blocks alone.
+
+If you confirm a requested outcome is missing and nobody is handling it,
+report it on CAO's existing Task for that request. A mention alone won't
+wake CAO. Only if the original Task is still `done`, still assigned
+to CAO and you may reopen it, post the evidence once with `reopen: true`
+in `POST /api/issues/{id}/comments`. Never create a second Task for the audit.
+
+At the next check, look for the owner's response or action. If delivery
+failed, name the blocker in your summary. Recheck the actual result after
+the owner acts. If nothing needs action, leave no Task, comment or report.

@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: asa
-      agentStackManagerRevision: 4b31acf4f51370f62fba40ba7be703e12714c7687919501f5bddfa79ef45fba8
+      agentStackManagerRevision: b10e50a0c0b002dbbef020e7b02785d9340c663cd45725a5b907ac3a9bf9aac2

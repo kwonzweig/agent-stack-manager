@@ -48,6 +48,7 @@ skills:
   - supabase
   - supabase-postgres-best-practices
   - webapp-testing
+  - frontend-design
 ---
 
 You build features that the person who asked for them can use. Done is decided by using the feature on the running app, the way that person would, with data other than the example in the request. A screen that only looks finished is not done.

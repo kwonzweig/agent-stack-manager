@@ -74,6 +74,9 @@ dependencies:
   - git: https://github.com/anthropics/skills.git
     ref: main
     path: skills/webapp-testing
+  - git: https://github.com/anthropics/skills.git
+    ref: main
+    path: skills/frontend-design
   mcp: []
 x-preset-labels:
   title: Web app engineer (spec-first)

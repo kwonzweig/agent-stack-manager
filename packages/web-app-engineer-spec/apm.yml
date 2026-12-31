@@ -25,9 +25,6 @@ dependencies:
     path: skills/engineering/code-review
   - git: https://github.com/mattpocock/skills.git
     ref: main
-    path: skills/engineering/grill-with-docs
-  - git: https://github.com/mattpocock/skills.git
-    ref: main
     path: skills/engineering/diagnosing-bugs
   - git: https://github.com/mattpocock/skills.git
     ref: main

@@ -7,4 +7,4 @@ agents:
         enabled: false
     metadata:
       agentStackManagerPackageId: web-app-engineer-spec
-      agentStackManagerRevision: 440786f2f08c358be33e812ca9c8bd37e4496940c20ce47c10d94bdacbb2534d
+      agentStackManagerRevision: a229ff5e64b8e701063a662fd66665688f6b806d05baeb6e0c2be42b6ef89dc6

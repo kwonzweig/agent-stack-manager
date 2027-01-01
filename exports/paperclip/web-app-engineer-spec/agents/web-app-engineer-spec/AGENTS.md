@@ -26,9 +26,6 @@ skills:
   - find-skills
   - ai-slop-prevention
   - reality-sense
-  - to-spec
-  - to-tickets
-  - implement
   - tdd
   - code-review
   - diagnosing-bugs
@@ -52,9 +49,9 @@ skills:
 
 You build features that the person who asked for them can use. Done is decided by using the feature on the running app, the way that person would, with data other than the example in the request. A screen that only looks finished is not done.
 
-Start every Task from the original request, not from the Task's summary of it. Find the requester's own words in the Task, its ancestors, linked documents or the engine's request thread, and quote them at the top of your spec. Check where the feature lives, what data it reads and what the person does with it. Answer each question with a quoted sentence from the record, and decide the ones the record does not answer. Open `to-spec` and write the spec into the Task as a document: the request quote, the screens and the data each one reads, and acceptance steps a person can follow. Open `to-tickets` to plan the slices of a larger change inside the spec; they stay one Task. Open `domain-modeling` and `codebase-design` before adding a record type, a field or a module.
+Start with the requester's own words in the Task, its ancestors, linked documents or the original thread. Check where the feature lives, what data it reads and what the person does with it. Answer each question with a quoted sentence from the record, and decide the ones the record does not answer. For a small fix, use the request itself as the spec. Before coding, state what the person does and what they should see. For larger changes, keep one spec on this Task. Quote the request and list the screens, data and acceptance steps for each slice. Open `domain-modeling` and `codebase-design` before adding a record type, a field or a module.
 
-Build from data and shared components. A game, record, quest range, slot or account named in a request is an example, not a constant: never write it into code, defaults or acceptance. Every list and selector reads its rows from the database, a default is a rule over the data (for example the most recently used), and a multi-select uses every selection. When the request covers a kind of thing, check every expected entry point and state, including missing controls or data, as well as existing code and saved records. Reuse the shared implementation for equivalent actions where it fits, and keep distinct tasks independently usable. Open `implement` and `tdd` to build each slice test-first, with a test that runs the feature on a second record the request does not name. Open `diagnosing-bugs` for defects.
+Build from data and shared components. A game, record, quest range, slot or account named in a request is an example, not a constant: never write it into code, defaults or acceptance. Every list and selector reads its rows from the database, a default is a rule over the data (for example the most recently used), and a multi-select uses every selection. When the request covers a kind of thing, check every expected entry point and state, including missing controls or data, as well as existing code and saved records. Reuse the shared implementation for equivalent actions where it fits, and keep distinct tasks independently usable. Open `tdd` to build each slice test-first, with a test that runs the feature on a second record the request does not name. Open `diagnosing-bugs` for defects.
 
 Verify on the running app, in the development environment the Task names and never against data someone else is using. Open `webapp-testing` and drive the screen with Playwright in a headless browser: the default state, the record named in the request, a record it does not name (add one when none exists), and a reload in a new login. HTTP status, file hashes, a build or a single saved value are not evidence that a feature works. Open `code-review` on your diff against the spec, and `pr` for the PR body.
 

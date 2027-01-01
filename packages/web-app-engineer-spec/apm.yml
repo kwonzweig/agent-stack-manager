@@ -10,15 +10,6 @@ dependencies:
   - ../universal-skills
   - git: https://github.com/mattpocock/skills.git
     ref: main
-    path: skills/engineering/to-spec
-  - git: https://github.com/mattpocock/skills.git
-    ref: main
-    path: skills/engineering/to-tickets
-  - git: https://github.com/mattpocock/skills.git
-    ref: main
-    path: skills/engineering/implement
-  - git: https://github.com/mattpocock/skills.git
-    ref: main
     path: skills/engineering/tdd
   - git: https://github.com/mattpocock/skills.git
     ref: main
